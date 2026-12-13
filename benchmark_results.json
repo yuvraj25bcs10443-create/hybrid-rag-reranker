@@ -1,0 +1,38 @@
+{
+  "corpus_chunks": 53,
+  "query_count": 30,
+  "dense_only": {
+    "precision@1": 0.8,
+    "precision@5": 0.2867,
+    "recall@5": 0.9667,
+    "mrr@5": 0.865,
+    "ndcg@5": 0.8839
+  },
+  "bm25_only": {
+    "precision@1": 1.0,
+    "precision@5": 0.2933,
+    "recall@5": 1.0,
+    "mrr@5": 1.0,
+    "ndcg@5": 1.0
+  },
+  "hybrid_rrf": {
+    "precision@1": 0.9,
+    "precision@5": 0.2933,
+    "recall@5": 1.0,
+    "mrr@5": 0.9417,
+    "ndcg@5": 0.9537
+  },
+  "hybrid_rrf_reranked_5fold_cv": {
+    "precision@1": 1.0,
+    "precision@5": 0.2933,
+    "recall@5": 1.0,
+    "mrr@5": 1.0,
+    "ndcg@5": 1.0
+  },
+  "relative_precision_at_1_gain_vs_dense": 0.25,
+  "relative_mrr_at_5_gain_vs_dense": 0.1561,
+  "faithfulness_demo": {
+    "grounded_score": 1.0,
+    "hallucinated_score": 0.0
+  }
+}
